@@ -9,11 +9,11 @@
 
 <br/><br/>
 
-<a href="https://share.google/llzm8hnakE0NjSiUz"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-84CC16?style=for-the-badge&logo=github&logoColor=white&labelColor=365314" height="44" alt="Explore project" /></a>
+<a href="https://share.google/YZWVmabqrLiF2YHuO"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-84CC16?style=for-the-badge&logo=github&logoColor=white&labelColor=365314" height="44" alt="Explore project" /></a>
 &nbsp;
-<a href="https://share.google/llzm8hnakE0NjSiUz"><img src="https://img.shields.io/badge/GET_STARTED-0891B2?style=for-the-badge&logo=python&logoColor=white&labelColor=155E75" height="44" alt="Get started" /></a>
+<a href="https://share.google/YZWVmabqrLiF2YHuO"><img src="https://img.shields.io/badge/GET_STARTED-0891B2?style=for-the-badge&logo=python&logoColor=white&labelColor=155E75" height="44" alt="Get started" /></a>
 &nbsp;
-<a href="https://share.google/llzm8hnakE0NjSiUz"><img src="https://img.shields.io/badge/PROJECT_RESOURCES-1E40AF?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=172554" height="44" alt="Project resources" /></a>
+<a href="https://share.google/YZWVmabqrLiF2YHuO"><img src="https://img.shields.io/badge/PROJECT_RESOURCES-1E40AF?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=172554" height="44" alt="Project resources" /></a>
 
 <br/><br/>
 
@@ -171,7 +171,7 @@ Check the linked project resources for its actual file structure, dependencies, 
 
 <br/>
 
-<a href="https://share.google/llzm8hnakE0NjSiUz"><img src="https://img.shields.io/badge/OPEN_PROJECT_RESOURCES-84CC16?style=for-the-badge&logo=github&logoColor=white&labelColor=365314" height="52" alt="Open project resources" /></a>
+<a href="https://share.google/YZWVmabqrLiF2YHuO"><img src="https://img.shields.io/badge/OPEN_PROJECT_RESOURCES-84CC16?style=for-the-badge&logo=github&logoColor=white&labelColor=365314" height="52" alt="Open project resources" /></a>
 
 <br/><br/>
 
